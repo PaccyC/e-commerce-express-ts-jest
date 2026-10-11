@@ -6,7 +6,8 @@
     "test": "jest",
     "dev": "nodemon src/index.ts",
     "test:coverage": "jest --coverage",
-    "build": "tsc"},
+    "build": "tsc"
+  },
   "author": "",
   "license": "ISC",
   "description": "",
